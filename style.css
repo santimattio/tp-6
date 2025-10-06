@@ -1,0 +1,21 @@
+body{
+padding-left: 21%;
+padding-right: 21%;
+background-color: cadetblue;
+}
+
+main{
+    border: 3px solid black;
+    background-color: aquamarine;
+}
+
+.hoal{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 200%;
+}
+
+.e{
+    background-color: aqua;
+}
